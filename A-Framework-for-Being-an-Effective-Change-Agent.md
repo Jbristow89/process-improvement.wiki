@@ -10,6 +10,6 @@ I replied, "If you want to make a change, what are your steps?"
 
 Over the years, I've tried to embody this process for change. I've made lots of mistakes and learned a lot of lessons. Below is an effort to convey my lessons learned, pitfalls found, and tweaks I've made to the original idea Tyler gave me. 
 
-# Understanding Bottlenecks and Constraints
+## Understanding Bottlenecks and Constraints
 
 
