@@ -1,8 +1,8 @@
 As a Scrum Master, one of the most important parts of my job is process improvement for teams. This can also be one of the most frustrating parts of my job. Improving a team effectively can be a challenging endeavor. I can't count the amount of times I've found myself thinking, "I'm trying to make everyone's lives easier. Why is there so much resistance?" My frustrations often boil over into my confidence and I find myself thinking I should just give up. 
 
-Early in my career this frustration lead me to reach out to an agile coach named, Tyler. Tyler had a different way of thinking about things than I was had previously seen. His background was software development and working as a change agent for Toyota Connected so he tended to see things through a lean process lens. Over the next few years he became one of my closest friends at work.
+Early in my career this frustration lead me to reach out to an agile coach named Tyler. Tyler had a different way of thinking about things than I had previously seen. His background was software development and worked as a change agent for Toyota Connected so he tended to see things through a lean process lens. Over the next few years he became one of my closest friends at work.
 
-One of our earlier meetings he said something in passing that changed my career. Voicing his frustration over a decision that was made, he said, "We don't even understand our bottlenecks. We started solutioning before we understood what our issues are." 
+During one of our earlier meetings he said something in passing that changed my career. Voicing his frustration over a decision that was made, he said, "We don't even understand our bottlenecks. We started solutioning before we understood what our issues are." 
 
 I replied, "If you want to make a change, what are your steps?" 
 
@@ -18,9 +18,9 @@ Maybe there's something to their hostility. Scrum is hostile, or at least it can
 
 Any change to the way product is delivered should begin with a thorough understanding of the bottlenecks and constraints our teams encounter on a day to day basis. When integrating into a team, the best place to identify potential problem areas is through dedicated time with team members. Spend time learning about people's jobs; what do they like about their work, what do they dislike, what are consistent issues that rear their heads. Integrate yourself into the team as much as possible by helping make people's job easier. Not by telling them what will make it easier, but by asking and then executing on their asks. 
 
-While you execute on their asks, start to watch the flow of work through your system. Begin to track where items get stuck. Be transparent with the team about what you are doing since their transparency will help your data integrity. As you collect data try to be as close to the work as possible. In manufacturing "Gemba Walks" are used to collect information about the flow of work through a system. These walks involve an analyst walking the plant floor alongside pieces of work. While it's much harder to literally walk alongside software being developed, we want to embody the idea of "Gemba" however we can. Do not settle for a status board, but rather ask questions about the true work. 
+While you execute on their asks, start to watch the flow of work through your system. Begin to track where items get stuck. Be transparent with the team about what you are doing since their transparency will help your data integrity. As you collect data try to be as close to the work as possible. In manufacturing, "Gemba Walks" are used to collect information about the flow of work through a system. These walks involve an analyst walking the plant floor alongside pieces of work. While it's much harder to literally walk alongside software being developed, we want to embody the idea of "Gemba" however we can. Do not settle for a status board, but rather ask questions about the true work. 
 
-Our ultimate goal here is to be able to tell the story of constraints within the team to anyone. Your goal should be to be able to convince executives of the issue you've seen through the data you collected (although you will first be presenting it to your team). Create a presentation that takes you five minutes to present the core issue and that you could expand upon for fifteen to thirty minutes. Understand not just what is happening, but why it is happening. Root cause analysis will be key during this stage of our framework. 
+Our ultimate goal here is to be able to tell the story of constraints within the team to anyone. Your goal should be to be able to convince executives of the issue you've seen through the data you collected (although you will first be presenting it to your team). Create a presentation that takes you five minutes to present the core issue and that you could expand upon for fifteen to thirty minutes. Understand not just what is happening, but why it is happening. Root cause analysis will be key during this stage of our framework. During this phase, try to develop KPIs that you would like to track for improvement.
 
 Other tools used in this stage will include: Value Stream Maps, Fishbone Diagrams, Gap Analysis, A12 problem solving worksheets, and many more. Use any tool or idea you have at your disposal to create data that tells the story of the bottleneck you defined. 
 
@@ -45,4 +45,6 @@ Because bottlenecks are often solutions previously put in place, removing them h
 KPIs at this point can range anywhere from speed of delivery to effectiveness of the product. You should build KPIs around any risk that you are taking with the experiment to evaluate the potential risk/reward. 
 
 
+## Acceleration after Validation
 
+This phase should only be entered after your hypothesis has been validated. 
