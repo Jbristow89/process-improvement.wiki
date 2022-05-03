@@ -26,4 +26,12 @@ Other tools used in this stage will include: Value Stream Maps, Fishbone Diagram
 
 ## Optimize within the Bottlenecks and Constraints
 
-Once we have identified our problem and can quantify it we will bring that information before the team. After you've built your presentation and recovered from your existential crises that inevitable follows the realization that three months of your work has been boiled down into about 5 slides, you're ready to go before your team. Your presentation should be formatted in a way that presenting to your team feels intuitive and comfortable to you. We want to arrange the data in a way that should feel familiar to the team. If this is done right 
+Once we have identified our problem and can quantify it we will bring that information before the team. After you've built your presentation and recovered from your existential crises that inevitable follows the realization that three months of your work has been boiled down into about 5 slides, you're ready to go before your team. Your presentation should be formatted in a way that presenting to your team feels intuitive and comfortable to you. We want to arrange the data in a way that should feel familiar to the team. The best complement someone can give you here is, "You've quantified what I've been feeling." 
+
+This stage often is about managing dependencies. A common example here is a requiring work from another team before we can move forward. Often called blockers or dependencies, depending upon the urgency, these pieces of work can greatly affect a team's ability to deliver in a timely fashion. To optimize within this constraint we should be evaluating how we can quickly resolve the dependency on a case by case basis. 
+
+Here our KPIs will all revolve around how successful we are at operating within a constraint. Set a goal for how much you want to improve you ability to handle the constraint. 
+
+Questions asked in this stage often include:  How do we more effectively communicate with the team that we require work from? How can we plan more efficiently to eliminate rework or wasteful work? How can we align our work with another team that we we're working with to move to production? Are there tools or meetings from another framework that we could use to be more in sync? 
+
+## 
