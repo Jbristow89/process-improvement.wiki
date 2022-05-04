@@ -10,7 +10,7 @@ I replied, "If you want to make a change, what are your steps?"
 
 Over the years, I've tried to embody this process for change. I've made lots of mistakes and learned a lot of lessons. Below is an effort to convey my lessons learned, pitfalls found, and tweaks I've made to the original idea Tyler gave me. 
 
-## Understanding Bottlenecks and Constraints - Tell Me Where It Hurts
+## Understanding Bottlenecks and Constraints
 
 Have you ever felt like your team doesn't just misunderstand Scrum, but outright dislikes Scrum? I have. I still do often. I've been told by developers, analysts, and product owners that they don't like Scrum or Agile. One product owner once went so far as to say to me, "Now you understand why Agile is nothing more than a nice idea," when I suggested there was a problem with the way that we were tracking our work. I've watched tenured Scrum Masters be hired only to be gone weeks later due to the hostility of their ideas. 
 
