@@ -40,11 +40,16 @@ One of our goals in Phase 1 of the framework was to understand root causes of ou
 
 Elimination of bottlenecks is not something to be taken lightly and often requires you to influence and befriend large numbers of people. Constraints that exist as long standing dependencies are often, especially in the case of large institutions, previous solutions to problems or needs that happened years ago. They often require skillset augmentation for team members, changes to code bases, budgetary decisions, and displacements of product backlogs. 
 
-Because bottlenecks are often solutions previously put in place, removing them has inherent risk. This is why it is imperative to create a controlled experiment around the removal of a bottleneck. Create a hypothesis that you can present to the people whose assistance you will need: If we do X we expect a Y response. Try to identify a small subset of work or people with low risk to perform the experiment on to either validate or invalidate your hypothesis. Documentation is especially important in this phase because you want to be as transparent as possible with even your failures. Remember if you make it to this stage, it's no longer just your team that has skin in the game in this phase. 
+Because bottlenecks are often solutions previously put in place, removing them has inherent risk. This is why it is imperative to create a controlled experiment around the removal of a bottleneck. Create a hypothesis that you can present to the people whose assistance you will need: If we do X we expect a Y response. Try to identify a small subset of work or people with low risk to perform the experiment on to either validate or invalidate your hypothesis. Documentation is especially important in this phase because you want to be as transparent as possible with even your failures. Identify key stakeholders and consult with them about what you want to do and why. Remember if you make it to this stage, it's no longer just your team that has skin in the game in this phase. 
 
-KPIs at this point can range anywhere from speed of delivery to effectiveness of the product. You should build KPIs around any risk that you are taking with the experiment to evaluate the potential risk/reward. 
+KPIs at this point can range anywhere from speed of delivery to effectiveness of the product. You should build KPIs around any risk that you are taking with the experiment to evaluate the potential risk/reward. You should also decide on an amount of time to run the experiment.
 
 
 ## Acceleration after Validation
 
-This phase should only be entered after your hypothesis has been validated. 
+Be ready for the possibility that you may consider the experiment successful but key stakeholders may not accept the risk associated with the speed gained from the removal of the constraint. That's okay. Remember that change agents aren't the ones writing the checks. More than anything we want to leave behind documentation and analysis for our next moves. 
+
+
+If all stakeholders agree that this change is beneficial and worth the added risk, we can accelerate. The Scrum Master often falls back into the role of facilitator here by facilitating the plan to roll out the changes from the experiment to more groups who are experiencing similar problems as we originally identified. 
+
+Prior to rolling out the changes to other groups, stakeholders should identify KPIs and continue to observe how other teams respond to the change. One of the pillars of DevOps is observability and we want to exemplify that with all changes that we make. As with everything in Scrum, transparency is key for decision making. 
