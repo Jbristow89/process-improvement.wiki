@@ -49,9 +49,8 @@ KPIs at this point can range anywhere from speed of delivery to effectiveness of
 
 (Not comfortable with this transition. May need to change)
 
-Be ready for the possibility that you may consider the experiment successful but key stakeholders may not accept the risk associated with the speed gained from the removal of the constraint. That's okay. Remember that change agents aren't the ones writing the checks. More than anything we want to leave behind documentation and analysis for our next moves. 
+Be ready for the possibility that you may consider the experiment successful but key stakeholders may not accept the risk associated with the removal of the constraint. That's okay. Remember that change agents aren't the ones writing the checks. More than anything we want to leave behind documentation and analysis for our next moves. 
 
-
-If all stakeholders agree that this change is beneficial and worth the added risk, we can accelerate. The Scrum Master often falls back into the role of facilitator here by facilitating the plan to roll out the changes from the experiment to more groups who are experiencing similar problems as we originally identified. 
+If all stakeholders agree that this change is beneficial and worth the added risk, we can accelerate. The Scrum Master often falls back into the role of facilitator here by facilitating the plan to roll out the changes from the experiment to more groups who are experiencing similar problems.
 
 Prior to rolling out the changes to other groups, stakeholders should identify KPIs and continue to observe how other teams respond to the change. One of the pillars of DevOps is observability and we want to exemplify that with all changes that we make. As with everything in Scrum, transparency is key for decision making. 
