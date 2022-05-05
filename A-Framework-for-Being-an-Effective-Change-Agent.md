@@ -54,3 +54,7 @@ Be ready for the possibility that you may consider the experiment successful but
 If all stakeholders agree that this change is beneficial and worth the added risk, we can accelerate. The Scrum Master often falls back into the role of facilitator here by facilitating the plan to roll out the changes from the experiment to more groups who are experiencing similar problems.
 
 Prior to rolling out the changes to other groups, stakeholders should identify KPIs and continue to observe how other teams respond to the change. One of the pillars of DevOps is observability and we want to exemplify that with all changes that we make. As with everything in Scrum, transparency is key for decision making. 
+
+
+
+(To-do Conclusion)
