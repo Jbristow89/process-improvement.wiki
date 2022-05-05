@@ -47,6 +47,8 @@ KPIs at this point can range anywhere from speed of delivery to effectiveness of
 
 ## Acceleration after Validation
 
+(Not comfortable with this transition. May need to change)
+
 Be ready for the possibility that you may consider the experiment successful but key stakeholders may not accept the risk associated with the speed gained from the removal of the constraint. That's okay. Remember that change agents aren't the ones writing the checks. More than anything we want to leave behind documentation and analysis for our next moves. 
 
 
