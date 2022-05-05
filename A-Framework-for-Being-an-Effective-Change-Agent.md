@@ -6,13 +6,13 @@ During one of our earlier meetings he said something in passing that changed my 
 
 I replied, "If you want to make a change, what are your steps?" 
 
-"First I work to understand my bottlenecks and constraints, then we optimize within those bottlenecks and constraints, after that we slowly remove the bottle necks and constraints through controlled experiment, and then accelerate." 
+"First I work to understand my bottlenecks and constraints, then we optimize within those bottlenecks and constraints, after that we slowly remove the bottlenecks and constraints through controlled experiment, and then accelerate." 
 
-Over the years, I've tried to embody this process for change. I've made lots of mistakes and learned a lot of lessons. Below is an effort to convey my lessons learned, pitfalls found, and tweaks I've made to the original idea Tyler gave me. 
+Over the years I've tried to embody this process for change. I've made a lot of mistakes and learned a lot of lessons. Below is an effort to convey my lessons learned, pitfalls found, and tweaks I've made to the original idea Tyler gave me. 
 
 ## Understanding Bottlenecks and Constraints
 
-Have you ever felt like your team doesn't just misunderstand Scrum, but outright dislikes Scrum? I have. I still do often. I've been told by developers, analysts, and product owners that they don't like Scrum or Agile. One product owner once went so far as to say to me, "Now you understand why Agile is nothing more than a nice idea," when I suggested there was a problem with the way that we were tracking our work. I've watched tenured Scrum Masters be hired only to be gone weeks later due to the hostility of their teams toward their ideas. 
+Have you ever felt like your team doesn't just misunderstand Scrum, but outright dislikes Scrum? I have. I still do often. I've been told by developers, analysts, and product owners that they don't like Scrum or Agile. One product owner once went so far as to say to me, "Now you understand why Agile is nothing more than a nice idea." I've watched tenured Scrum Masters be hired only to be gone weeks later due to the hostility of their teams toward their ideas. 
 
 Maybe there's something to their hostility. Scrum is hostile, or at least it can be. I've seen Scrum Masters(okay it was me) wield the scrum guide like a weapon, changing workflows at a whim because the divine Jeff Sutherland told us to. Agile reorganizations come down from upper management like proclamations from the Vatican onto the peasant class. "Thou shalt not use a 4 when story pointing." And we as Scrum Master wonder why developer blog posts are littered with **I HATE Scrum** posts. We have traded in our ability to listen, understand, and empathize in an effort to cram everyone into the square box that is the framework of our choosing. We've become the doctor that tells our patient to take their vitamins every day when they've come to us because their leg is broken. 
 
