@@ -26,7 +26,7 @@ Other tools used in this stage will include: Value Stream Maps, Fishbone Diagram
 
 ## Optimize within the Bottlenecks and Constraints
 
-Once we have identified our problem and can quantify it, we will bring that information before the team. After you've built your presentation (and recovered from your existential crises that inevitable follows the realization that three months of your work has been boiled down into about 5 slides) you're ready to go before your team. Your presentation should be formatted so that presenting to your team feels intuitive and comfortable to you. You should arrange the data in a way thatfeels familiar to the team. The best complement someone can give you here is, "You've quantified what I've been feeling." 
+Once we have identified our problem and can quantify it, we will bring that information before the team. After you've built your presentation (and recovered from your existential crises that inevitably follows the realization that three months of your work has been boiled down into about 5 slides) you're ready to go before your team. Your presentation should be formatted so that presenting to your team feels intuitive and comfortable to you. You should arrange the data in a way that feels familiar to the team. The best complement someone can give you here is, "You've quantified what I've been feeling." 
 
 This stage often is about managing dependencies. A common example here is requiring work from another team before we can move forward. Often called blockers or dependencies, these pieces of work can greatly affect a team's ability to deliver in a timely fashion. To optimize within this constraint we should be evaluating how we can quickly resolve the dependency on a case by case basis. 
 
