@@ -23,7 +23,7 @@ Start to watch the flow of work through your team's system for delivery. Begin t
 
 Our ultimate goal here is to be able to tell the story of constraints (want to include data in this sentence) to anyone. Your goal should be to be able to convince executives of the issue you've seen through the data you collected (although you will first be presenting it to your team). Create a presentation that takes you five minutes to present the core issue and that you could expand upon for fifteen to thirty minutes. Understand not just what is happening, but why it is happening. Root cause analysis will be key during this stage of our framework. During this phase, determine what KPIs are impacted by this bottleneck.
 
-Other tools used in this stage will include: Value Stream Maps, Fishbone Diagrams, Gap Analysis, A3 problem solving worksheets, "The Five Whys" and many more. Use any tool or idea you have at your disposal to create data that tells the story of the bottleneck you found. 
+There are a variety of tools to use in this stage of analysis. They include Value Stream Maps, Fishbone Diagrams, Gap Analysis, A3 problem solving worksheets, and "The Five Whys."  
 
 ## Optimize within the Bottlenecks and Constraints
 
